@@ -1,1 +1,1 @@
-Welcome to the BlazorStateHasChangedShow wiki!
+Here you'll find meta information about the show.
